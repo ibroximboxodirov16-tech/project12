@@ -1,0 +1,127 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* tag nomi bilan chaqirish */
+
+h1{
+    color: grey;
+}
+
+h2{
+    color: ghostwhite;
+}
+
+h3{
+    color: goldenrod;
+}
+
+h4{
+    color: gold;
+}
+
+h5{
+    color: green;
+}
+
+h6{
+    color: brown;
+}
+
+p{
+    color: blanchedalmond;
+}
+
+strong{
+    color: black;
+}
+
+div{
+    color:blue;
+}
+
+del{
+    color: red;
+}
+
+.oneh1{
+    color: greenyellow;
+}
+
+.oneh2{
+    color: grey;
+}
+
+.oneh3{
+    color: gold;
+}
+
+.oneh4{
+    color: bisque;
+}
+
+.oneh5{
+    color: burlywood;
+}
+
+.oneh6{
+    color: blanchedalmond;
+}
+
+.oneh7{
+    color: rosybrown;
+}
+
+.oneh8{
+    color: rebeccapurple;
+}
+
+.oneh9{
+    color: red;
+}
+
+.oneh10{
+    color: black;
+}
+
+#oneidh1{
+    color: darkcyan;
+}
+
+#oneidh2{
+    color: darkred;
+}
+
+#oneidh3{
+    color: darkgreen;
+}
+
+#oneidh4{
+    color: darkblue;
+}
+
+#oneidh5{
+    color: rgb(255, 153, 0);
+}
+
+#oneidh6{
+    color: rgb(24, 20, 20);
+}
+
+#oneidh7{
+    color: rosybrown;
+}
+
+#oneidh8{
+    color: red;
+}
+
+#oneidh9{
+    color: black;
+}
+
+#oneidh10{
+    color: rgb(7, 7, 54);
+}
